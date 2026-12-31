@@ -32,3 +32,7 @@ The 2026 research presented at [TAIG](https://www.ln.edu.hk/sds/news-and-events-
 [Website](https://ethosgpt.github.io/) · [Source organization](https://github.com/EthosGPT)
 
 **Visual identity:** World land outlines made with [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), public-domain data; all colorful dialogue markers are illustrative and not observations, cultural classifications, or actual community locations.
+
+## Graphics and Reuse Notices | 图形与再使用声明
+
+Made with [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) (public-domain land data). Original EthosGPT graphics and illustrative markers. See the [complete source and reuse register](ATTRIBUTION.md) for source version, adaptations and rights scope.
