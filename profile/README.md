@@ -3,12 +3,12 @@
 <a href="https://ethosgpt.github.io/">
   <picture>
     <source media="(max-width: 720px)" srcset="mobile.svg">
-    <img src="cover.svg" width="100%" alt="EthosGPT: Whose values shape intelligence? From cultural representation to human welfare and responsible decision-making.">
+    <img src="cover.svg" width="100%" alt="EthosGPT: Global cultures, local voices. Whose values shape intelligence? A world map with illustrative dialogue markers.">
   </picture>
 </a>
 
-**Human value diversity · Cultural representation · Responsible innovation**  
-**人类价值多样性 · 文化代表性 · 负责任创新**
+**Global cultures · Local voices · Responsible innovation**  
+**全球文化 · 本土声音 · 负责任创新**
 
 EthosGPT is an interdisciplinary research initiative founded by [Luyao Zhang](https://scholars.duke.edu/person/luyao.zhang). We study how intelligent systems represent diverse human values, how those representations affect decisions, and how trustworthy institutions can support human flourishing.
 
@@ -30,3 +30,5 @@ The 2026 research presented at [TAIG](https://www.ln.edu.hk/sds/news-and-events-
 2026 年已展示成果与后续独立研究相区分。新成果将在完成验证、获得发布许可后逐步上线。
 
 [Website](https://ethosgpt.github.io/) · [Source organization](https://github.com/EthosGPT)
+
+**Visual identity:** World land outlines made with [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), public-domain data; all colorful dialogue markers are illustrative and not observations, cultural classifications, or actual community locations.
